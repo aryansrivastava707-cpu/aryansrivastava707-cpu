@@ -78,9 +78,18 @@ I enjoy building practical software projects and learning how things work under 
 - Exploring AI/ML, web development, and cybersecurity.
 - Learning through collaborative work and hackathons.
 
-## 📜 Certification
+## 📜 Certifications
 
-- Adobe Generative AI Certificate
+### Adobe
+- Adobe Generative AI
+- Adobe Digital Marketing
+
+### MongoDB — July 2026
+- [AI and Innovation: How MongoDB Enables a Resilient AI Strategy](https://www.credly.com/go/unZoG5ZE)
+- [Building RAG Apps Using MongoDB](https://www.credly.com/badges/39d15dc0-2bf1-407b-847e-8d6f3f9be221)
+- [Building AI Agents with MongoDB](https://www.credly.com/badges/aeacd71e-e829-4609-9fcd-f89e373be1b1)
+- [Building AI-Powered Search with MongoDB Vector Search](https://www.credly.com/badges/b36b80d0-61e3-4bc2-887a-900da7865ef6)
+- [MongoDB Basics for Students](https://www.credly.com/badges/8049d225-d911-448e-b82b-da98bda82f99)
 
 ---
 
