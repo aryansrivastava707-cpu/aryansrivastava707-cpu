@@ -48,7 +48,7 @@ I enjoy building practical software projects and learning how things work under 
 | [**SatarkAI**](https://github.com/aryansrivastava707-cpu/SatarkAI) | Scam-awareness tool that checks suspicious messages and URLs, explains warning signs, and suggests safer next steps. | Python, Flask, ML |
 | [**Milk-Guard**](https://github.com/aryansrivastava707-cpu/Milk-Guard) | Milk-quality screening prototype using pH, TDS, and temperature readings with a web dashboard. | ESP32, Flask, ML |
 | [**Driver-Drowsiness-Detection**](https://github.com/aryansrivastava707-cpu/Driver-Drowsiness-Detection) | Webcam-based drowsiness detection prototype using eye-related visual indicators. | Python, OpenCV, MediaPipe |
-| [**RevisionDeck**](https://github.com/aryansrivastava707-cpu/RevisionDeck) | Flashcard revision app with active recall, review ratings, and due-date scheduling. | Python, Flask, SQLite |
+| [**Revision-Deck**](https://github.com/aryansrivastava707-cpu/Revision-Deck) | Flashcard revision app with active recall, review ratings, and due-date scheduling. | Python, Flask, SQLite |
 | [**Pantry-Ledger**](https://github.com/aryansrivastava707-cpu/Pantry-Ledger) | Pantry inventory manager with stock tracking, consumption recording, low-stock suggestions, and a shopping list. | Python, Flask, SQLite |
 | [**IncidentBoard**](https://github.com/aryansrivastava707-cpu/IncidentBoard) | Issue-tracking board for reporting issues, managing priority and status, and viewing activity history. | Python, Flask, SQLite |
 | [**Resume-Verification**](https://github.com/aryansrivastava707-cpu/Resume-Verification) | Resume review prototype that evaluates submitted claims and presents verification-oriented results. | Python, FastAPI |
