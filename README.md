@@ -50,7 +50,7 @@ I enjoy building practical software projects and learning how things work under 
 | [**Driver-Drowsiness-Detection**](https://github.com/aryansrivastava707-cpu/Driver-Drowsiness-Detection) | Webcam-based drowsiness detection prototype using eye-related visual indicators. | Python, OpenCV, MediaPipe |
 | [**Revision-Deck**](https://github.com/aryansrivastava707-cpu/Revision-Deck) | Flashcard revision app with active recall, review ratings, and due-date scheduling. | Python, Flask, SQLite |
 | [**Pantry-Ledger**](https://github.com/aryansrivastava707-cpu/Pantry-Ledger) | Pantry inventory manager with stock tracking, consumption recording, low-stock suggestions, and a shopping list. | Python, Flask, SQLite |
-| [**IncidentBoard**](https://github.com/aryansrivastava707-cpu/IncidentBoard) | Issue-tracking board for reporting issues, managing priority and status, and viewing activity history. | Python, Flask, SQLite |
+| [**Incident-Board**](https://github.com/aryansrivastava707-cpu/Incident-Board) | Issue-tracking board for reporting issues, managing priority and status, and viewing activity history. | Python, Flask, SQLite |
 | [**Resume-Verification**](https://github.com/aryansrivastava707-cpu/Resume-Verification) | Resume review prototype that evaluates submitted claims and presents verification-oriented results. | Python, FastAPI |
 | [**Smart-Medicine-Box**](https://github.com/aryansrivastava707-cpu/Smart-Medicine-Box) | Medication management dashboard concept for reminders, schedules, and compartment monitoring. | JavaScript, IoT |
 | [**Campus-Resource-Booker**](https://github.com/aryansrivastava707-cpu/Campus-Resource-Booker) | Campus resource booking app designed to prevent overlapping reservations. | Python, SQLite, React, TypeScript |
