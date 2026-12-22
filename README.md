@@ -82,7 +82,7 @@ I enjoy building practical software projects and learning how things work under 
 
 ### Adobe
 - Adobe Generative AI
-- [Adobe Digital Marketing — Coursera (22 September 2025)](https://coursera.org/verify/RHQZJB243O7Q)
+- [Adobe Digital Marketing — Coursera](https://coursera.org/verify/RHQZJB243O7Q)
 
 ### MongoDB — July 2026
 - [AI and Innovation: How MongoDB Enables a Resilient AI Strategy](https://www.credly.com/go/unZoG5ZE)
